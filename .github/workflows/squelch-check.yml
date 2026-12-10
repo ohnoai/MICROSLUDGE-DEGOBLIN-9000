@@ -9,7 +9,7 @@
 # actions/checkout, which fails the check.
 #
 # Needs one repository secret: SQUELCH_READ_TOKEN, a fine-grained token on
-# ohnoai with read-only Contents access to ohnoai/squelch. See
+# oddestly with read-only Contents access to oddestly/squelch. See
 # docs/guides/github-lock.md in squelch.
 
 name: squelch
@@ -38,7 +38,7 @@ jobs:
       - name: Check out squelch
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: ohnoai/squelch
+          repository: oddestly/squelch
           ref: main
           token: ${{ secrets.SQUELCH_READ_TOKEN }}
           path: squelch
